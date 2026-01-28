@@ -1,0 +1,48 @@
+.sidebar {
+    width: 260px;
+    background-color: #1a2332; /* اللون الكحلي من الفيجما */
+    height: 100vh;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 0;
+    position: fixed; /* عشان يفضل ثابت وأنتِ بتعملي scroll */
+}
+
+.logo-section {
+    padding: 0 20px 40px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand-name {
+    color: #d4af37; /* اللون الذهبي */
+    font-size: 1.2rem;
+}
+
+.nav-menu ul {
+    list-style: none;
+}
+
+.nav-item {
+    padding: 15px 25px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    border-bottom: 0.5px solid rgba(255,255,255,0.1);
+}
+
+.nav-item:hover, .nav-item.active {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #d4af37;
+}
+
+.logout-section {
+    margin-top: auto; /* بينزل  الزرار لتحت خالص */
+    padding: 20px 25px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    cursor: pointer;
+}
